@@ -12,7 +12,7 @@ The dataset consists of survey responses to six questions (X1–X6), each rated 
 ### Target
 - **Y**: Customer happiness (0 = unhappy, 1 = happy)
 
-###Features
+### Features
 - **X1**: Order delivered on time
 - **X2**: Order contents as expected
 - **X3**: Could order everything wanted
